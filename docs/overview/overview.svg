@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1116" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Plant Stress Ontology (PSO) architecture</title>
+<desc id="d">Top level: Continuants, Occurrents; Reused ontologies: NCBI Taxonomy, Plant Ontology, Gene Ontology; Plant stress: Maize, Potato, Soybean, Rice, Grape, Bean, Wheat, Damage by animals</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Plant Stress Ontology (PSO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Biotic and abiotic stresses on plants</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">4,899 classes · 141 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="384.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="459.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="642.0" width="1710.0" height="360.0" rx="16" fill="#e2f3f1"/><rect x="24" y="642.0" width="6" height="360.0" rx="3" fill="#008881"/>
+<text x="46.0" y="676.0" font-size="18" fill="#008881" font-weight="700">Plant stress</text>
+<text x="46.0" y="699.0" font-size="13" fill="#4c5d69" font-weight="400">By affected crop</text>
+<path d="M1000.0 404.0L1000.0 349.0Q1000.0 340.0 991.0 340.0L800.0 340.0Q791.0 340.0 791.0 331.0L791.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1366.0 404.0L1366.0 349.0Q1366.0 340.0 1357.0 340.0L1202.0 340.0Q1193.0 340.0 1193.0 331.0L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M433.0 662.0L433.0 583.4Q433.0 574.4 442.0 574.4L563.0 574.4Q572.0 574.4 572.0 565.4L572.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M433.0 662.0L433.0 583.4Q433.0 574.4 442.0 574.4L563.0 574.4Q572.0 574.4 572.0 565.4L572.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M451.0 870.0L451.0 847.0Q451.0 838.0 460.0 838.0L617.0 838.0Q626.0 838.0 626.0 829.0L626.0 554.2Q626.0 545.2 617.0 545.2L617.0 545.2Q608.0 545.2 608.0 536.2L608.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M451.0 870.0L451.0 847.0Q451.0 838.0 460.0 838.0L617.0 838.0Q626.0 838.0 626.0 829.0L626.0 554.2Q626.0 545.2 617.0 545.2L617.0 545.2Q608.0 545.2 608.0 536.2L608.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 662.0L469.0 641.8Q469.0 632.8 478.0 632.8L929.0 632.8Q938.0 632.8 938.0 623.8L938.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 662.0L469.0 641.8Q469.0 632.8 478.0 632.8L929.0 632.8Q938.0 632.8 938.0 623.8L938.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 662.0L799.0 583.4Q799.0 574.4 790.0 574.4L653.0 574.4Q644.0 574.4 644.0 565.4L644.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 662.0L799.0 583.4Q799.0 574.4 790.0 574.4L653.0 574.4Q644.0 574.4 644.0 565.4L644.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 870.0L799.0 815.0Q799.0 806.0 790.0 806.0L646.0 806.0Q637.0 806.0 637.0 797.0L637.0 554.2Q637.0 545.2 646.0 545.2L671.0 545.2Q680.0 545.2 680.0 536.2L680.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 870.0L799.0 815.0Q799.0 806.0 790.0 806.0L646.0 806.0Q637.0 806.0 637.0 797.0L637.0 554.2Q637.0 545.2 646.0 545.2L671.0 545.2Q680.0 545.2 680.0 536.2L680.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 662.0L835.0 612.6Q835.0 603.6 844.0 603.6L965.0 603.6Q974.0 603.6 974.0 594.6L974.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 662.0L835.0 612.6Q835.0 603.6 844.0 603.6L965.0 603.6Q974.0 603.6 974.0 594.6L974.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 662.0L1183.0 583.4Q1183.0 574.4 1174.0 574.4L1055.0 574.4Q1046.0 574.4 1046.0 565.4L1046.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 662.0L1183.0 583.4Q1183.0 574.4 1174.0 574.4L1055.0 574.4Q1046.0 574.4 1046.0 565.4L1046.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 870.0L835.0 847.0Q835.0 838.0 844.0 838.0L983.0 838.0Q992.0 838.0 992.0 829.0L992.0 554.2Q992.0 545.2 1001.0 545.2L1001.0 545.2Q1010.0 545.2 1010.0 536.2L1010.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 870.0L835.0 847.0Q835.0 838.0 844.0 838.0L983.0 838.0Q992.0 838.0 992.0 829.0L992.0 554.2Q992.0 545.2 1001.0 545.2L1001.0 545.2Q1010.0 545.2 1010.0 536.2L1010.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1157.0 308.0L1157.0 363.0Q1157.0 372.0 1148.0 372.0L836.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1157.0 308.0L1157.0 363.0Q1157.0 372.0 1148.0 372.0L836.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="404.8" y="563.4" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="502.5" y="578.9" font-size="13" fill="#8a4315" text-anchor="middle">disease has infectious ag…</text>
+<rect x="440.8" y="827.0" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="538.5" y="842.5" font-size="13" fill="#8a4315" text-anchor="middle">disease has infectious ag…</text>
+<rect x="605.8" y="621.8" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="703.5" y="637.3" font-size="13" fill="#8a4315" text-anchor="middle">disease causes dysfunctio…</text>
+<rect x="623.8" y="563.4" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="721.5" y="578.9" font-size="13" fill="#8a4315" text-anchor="middle">disease has infectious ag…</text>
+<rect x="623.8" y="795.0" width="188.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="718.0" y="810.5" font-size="13" fill="#8a4315" text-anchor="middle">damage has biotic causal…</text>
+<rect x="806.8" y="592.6" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="904.5" y="608.1" font-size="13" fill="#8a4315" text-anchor="middle">disease causes dysfunctio…</text>
+<rect x="1016.8" y="563.4" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1114.5" y="578.9" font-size="13" fill="#8a4315" text-anchor="middle">disease causes dysfunctio…</text>
+<rect x="815.8" y="827.0" width="195.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="913.5" y="842.5" font-size="13" fill="#8a4315" text-anchor="middle">damage causes dysfunction…</text>
+<rect x="932.2" y="361.0" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="376.5" font-size="13" fill="#8a4315" text-anchor="middle">has participant</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">10</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >independent continuant</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >characteristic</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >generically dependent continuant</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrents</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
+<rect x="508.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="427.0" font-size="15" fill="#fff" font-weight="700">NCBI Taxonomy</text>
+<text x="732.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3,917</text>
+<text x="520.0" y="458.0" font-size="13.5" fill="#19242d" >cellular organisms</text>
+<text x="520.0" y="479.0" font-size="13.5" fill="#19242d" >Viruses</text>
+<text x="520.0" y="500.0" font-size="13.5" fill="#19242d" >unclassified entries</text>
+<rect x="874.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Plant Ontology</text>
+<text x="1098.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">200</text>
+<text x="886.0" y="458.0" font-size="13.5" fill="#19242d" >plant anatomical entity</text>
+<text x="886.0" y="479.0" font-size="13.5" fill="#19242d" >plant structure development stage</text>
+<rect x="1240.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Gene Ontology</text>
+<text x="1464.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="1252.0" y="458.0" font-size="13.5" fill="#19242d" >gene product or complex activity</text>
+<text x="1252.0" y="479.0" font-size="13.5" fill="#19242d" >biological process</text>
+<rect x="325.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Maize</text>
+<text x="549.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">120</text>
+<text x="337.0" y="716.0" font-size="13.5" fill="#19242d" >maize fungal disease</text>
+<text x="337.0" y="737.0" font-size="13.5" fill="#19242d" >maize viral disease</text>
+<text x="337.0" y="758.0" font-size="13.5" fill="#19242d" >maize bacterial disease</text>
+<rect x="691.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Potato</text>
+<text x="915.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">77</text>
+<text x="703.0" y="716.0" font-size="13.5" fill="#19242d" >potato viral disease</text>
+<text x="703.0" y="737.0" font-size="13.5" fill="#19242d" >potato fungal disease</text>
+<text x="703.0" y="758.0" font-size="13.5" fill="#19242d" >potato bacterial disease</text>
+<rect x="1057.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Soybean</text>
+<text x="1281.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">70</text>
+<text x="1069.0" y="716.0" font-size="13.5" fill="#19242d" >soybean fungal disease</text>
+<text x="1069.0" y="737.0" font-size="13.5" fill="#19242d" >soybean viral disease</text>
+<text x="1069.0" y="758.0" font-size="13.5" fill="#19242d" >soybean bacterial disease</text>
+<rect x="1423.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Rice</text>
+<text x="1647.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">66</text>
+<text x="1435.0" y="716.0" font-size="13.5" fill="#19242d" >rice fungal disease</text>
+<text x="1435.0" y="737.0" font-size="13.5" fill="#19242d" >rice bacterial disease</text>
+<text x="1435.0" y="758.0" font-size="13.5" fill="#19242d" >rice viral disease</text>
+<rect x="325.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Grape</text>
+<text x="549.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">63</text>
+<text x="337.0" y="924.0" font-size="13.5" fill="#19242d" >grape fungal disease</text>
+<text x="337.0" y="945.0" font-size="13.5" fill="#19242d" >grape viral disease</text>
+<text x="337.0" y="966.0" font-size="13.5" fill="#19242d" >grape bacterial disease</text>
+<rect x="1423.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Bean</text>
+<text x="1647.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">63</text>
+<text x="1435.0" y="924.0" font-size="13.5" fill="#19242d" >bean fungal disease</text>
+<text x="1435.0" y="945.0" font-size="13.5" fill="#19242d" >bean viral disease</text>
+<text x="1435.0" y="966.0" font-size="13.5" fill="#19242d" >bean oomycete disease</text>
+<rect x="1057.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Wheat</text>
+<text x="1281.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">53</text>
+<text x="1069.0" y="924.0" font-size="13.5" fill="#19242d" >wheat fungal disease</text>
+<text x="1069.0" y="945.0" font-size="13.5" fill="#19242d" >wheat bacterial disease</text>
+<text x="1069.0" y="966.0" font-size="13.5" fill="#19242d" >wheat viral disease</text>
+<rect x="691.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Damage by animals</text>
+<text x="915.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">86</text>
+<text x="703.0" y="924.0" font-size="13.5" fill="#19242d" >potato animal damage</text>
+<text x="703.0" y="945.0" font-size="13.5" fill="#19242d" >grape animal damage</text>
+<text x="703.0" y="966.0" font-size="13.5" fill="#19242d" >cassava animal damage</text>
+<text x="46.0" y="1040.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1036.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1040.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1036.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1040.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1040.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1060.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1088.0" font-size="13" fill="#4c5d69" >Source: PSO, repository release</text>
+</svg>
