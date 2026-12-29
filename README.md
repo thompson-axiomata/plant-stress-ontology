@@ -1,8 +1,12 @@
-## Plant Stress Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Plant Stress Ontology · Independent study guide
 
 [Explore Plant Stress Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#pso-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/pso/) · [Publisher resource](https://obofoundry.org/ontology/pso.html)
 
 2026-01-08 · Planteome. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/Planteome/plant-stress-ontology/ff2f6d986f18b0fb19522a497e39cd8a83d0d9ec/pso.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Plant Stress Ontology (PSO) architecture: top level, reused ontologies, plant stress"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/plant-stress-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/plant-stress-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Plant Stress Ontology, 32 of its best-connected classes"></a></p>
 
